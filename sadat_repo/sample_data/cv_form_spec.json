@@ -1,0 +1,692 @@
+{
+ "personal": {
+  "label": "Personal details",
+  "repeat": false,
+  "fields": [
+   {
+    "key": "full_name",
+    "label": "Full name (in English)",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "email",
+    "label": "Email",
+    "type": "email",
+    "required": true
+   },
+   {
+    "key": "phone",
+    "label": "Phone, with country code",
+    "type": "phone",
+    "required": true,
+    "example": "+20 100 000 0000"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "country",
+    "label": "Country",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "linkedin",
+    "label": "LinkedIn profile URL",
+    "type": "url",
+    "required": false,
+    "help": "Shown as your LinkedIn user name with a clickable link."
+   },
+   {
+    "key": "github",
+    "label": "GitHub profile URL",
+    "type": "url",
+    "required": false,
+    "help": "Shown as your GitHub user name with a clickable link."
+   },
+   {
+    "key": "portfolio",
+    "label": "Portfolio or website",
+    "type": "url",
+    "required": false
+   },
+   {
+    "key": "nationality",
+    "label": "Nationality (optional)",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "date_of_birth",
+    "label": "Date of birth, YYYY-MM-DD (optional)",
+    "type": "date",
+    "required": false,
+    "help": "Optional. Most employers do not need it; include it only if your target employer expects it."
+   },
+   {
+    "key": "photo_path",
+    "label": "Photo (optional; see options.include_photo)",
+    "type": "image",
+    "required": false,
+    "help": "Square, face clearly visible. A photo can reduce ATS compatibility, so an ATS-safe copy without it is also made."
+   }
+  ]
+ },
+ "headline": {
+  "label": "Target role / headline",
+  "repeat": false,
+  "fields": [
+   {
+    "key": "headline",
+    "label": "Headline, e.g. 'Junior Data Analyst'",
+    "type": "text",
+    "required": false,
+    "help": "Use the title of the job you apply for."
+   }
+  ]
+ },
+ "summary": {
+  "label": "Summary (2-3 sentences)",
+  "repeat": false,
+  "fields": [
+   {
+    "key": "summary",
+    "label": "Summary",
+    "type": "textarea",
+    "required": false,
+    "help": "Who you are, what you do best, what you want. Max 450 characters."
+   }
+  ]
+ },
+ "education": {
+  "label": "Education",
+  "repeat": true,
+  "min": 1,
+  "fields": [
+   {
+    "key": "institution",
+    "label": "University / institute",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "degree",
+    "label": "Degree, e.g. BSc",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "field",
+    "label": "Field of study",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "location",
+    "label": "City, country",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "start",
+    "label": "Start (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "end",
+    "label": "End or expected end (YYYY-MM)",
+    "type": "month",
+    "required": true
+   },
+   {
+    "key": "expected",
+    "label": "Not graduated yet (show 'Expected')",
+    "type": "bool",
+    "required": false
+   },
+   {
+    "key": "gpa",
+    "label": "GPA, e.g. 3.4/4.0",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "details",
+    "label": "Highlights (optional bullets)",
+    "type": "list",
+    "required": false
+   }
+  ]
+ },
+ "experience": {
+  "label": "Work experience and internships",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "title",
+    "label": "Job title",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "company",
+    "label": "Company",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "location",
+    "label": "City, country",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "type",
+    "label": "Type",
+    "type": "select",
+    "required": false,
+    "options": [
+     "Full-time",
+     "Part-time",
+     "Internship",
+     "Freelance",
+     "Contract",
+     "Volunteer"
+    ]
+   },
+   {
+    "key": "start",
+    "label": "Start (YYYY-MM)",
+    "type": "month",
+    "required": true
+   },
+   {
+    "key": "end",
+    "label": "End (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "current",
+    "label": "I still work here",
+    "type": "bool",
+    "required": false
+   },
+   {
+    "key": "bullets",
+    "label": "What you did (1-6 bullets; action + tool + result)",
+    "type": "list",
+    "required": true
+   }
+  ]
+ },
+ "projects": {
+  "label": "Projects (include your graduation project)",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "name",
+    "label": "Project name",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "role",
+    "label": "Your role",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "start",
+    "label": "Start (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "end",
+    "label": "End (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "link",
+    "label": "Project link (GitHub / demo)",
+    "type": "url",
+    "required": false,
+    "help": "The project name becomes the clickable link. Paste the full address. It is shown as a clickable name, not as a long address."
+   },
+   {
+    "key": "technologies",
+    "label": "Technologies",
+    "type": "list",
+    "required": false
+   },
+   {
+    "key": "bullets",
+    "label": "What you built and the result (1-4 bullets)",
+    "type": "list",
+    "required": true
+   }
+  ]
+ },
+ "skills": {
+  "label": "Skills (group them)",
+  "repeat": true,
+  "min": 1,
+  "fields": [
+   {
+    "key": "group",
+    "label": "Group, e.g. Programming, Data, Cloud, Tools",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "items",
+    "label": "Skills in this group",
+    "type": "list",
+    "required": true
+   }
+  ]
+ },
+ "certifications": {
+  "label": "Certifications",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "name",
+    "label": "Certification",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "issuer",
+    "label": "Issuer",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "date",
+    "label": "Date (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "link",
+    "label": "Certificate / verification link",
+    "type": "url",
+    "required": false,
+    "help": "The certificate name becomes the clickable link. Paste the full address. It is shown as a clickable name, not as a long address."
+   },
+   {
+    "key": "credential",
+    "label": "Credential ID",
+    "type": "text",
+    "required": false
+   }
+  ]
+ },
+ "mother_tongue": {
+  "label": "Mother tongue",
+  "repeat": false,
+  "fields": [
+   {
+    "key": "mother_tongue",
+    "label": "Mother tongue(s), e.g. Arabic",
+    "type": "text",
+    "required": false
+   }
+  ]
+ },
+ "languages": {
+  "label": "Foreign languages",
+  "repeat": true,
+  "min": 0,
+  "help": "A1-A2 basic user, B1-B2 independent user, C1-C2 proficient user (CEFR)",
+  "fields": [
+   {
+    "key": "language",
+    "label": "Language",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "overall",
+    "label": "Overall level",
+    "type": "select",
+    "required": false,
+    "options": [
+     "A1",
+     "A2",
+     "B1",
+     "B2",
+     "C1",
+     "C2"
+    ]
+   },
+   {
+    "key": "listening",
+    "label": "Listening",
+    "type": "select",
+    "required": false,
+    "options": [
+     "A1",
+     "A2",
+     "B1",
+     "B2",
+     "C1",
+     "C2"
+    ]
+   },
+   {
+    "key": "reading",
+    "label": "Reading",
+    "type": "select",
+    "required": false,
+    "options": [
+     "A1",
+     "A2",
+     "B1",
+     "B2",
+     "C1",
+     "C2"
+    ]
+   },
+   {
+    "key": "speaking",
+    "label": "Speaking",
+    "type": "select",
+    "required": false,
+    "options": [
+     "A1",
+     "A2",
+     "B1",
+     "B2",
+     "C1",
+     "C2"
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Writing",
+    "type": "select",
+    "required": false,
+    "options": [
+     "A1",
+     "A2",
+     "B1",
+     "B2",
+     "C1",
+     "C2"
+    ]
+   },
+   {
+    "key": "certificate",
+    "label": "Language certificate, e.g. IELTS Academic (optional)",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "certificate_score",
+    "label": "Certificate score, e.g. 7.5 or C1",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "certificate_date",
+    "label": "Certificate date (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "certificate_link",
+    "label": "Certificate link",
+    "type": "url",
+    "required": false,
+    "help": "The certificate name becomes the clickable link."
+   }
+  ]
+ },
+ "awards": {
+  "label": "Awards and honors",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "title",
+    "label": "Award",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "issuer",
+    "label": "Awarded by",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "date",
+    "label": "Date (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "details",
+    "label": "Details (optional bullets)",
+    "type": "list",
+    "required": false
+   }
+  ]
+ },
+ "volunteering": {
+  "label": "Volunteering and activities",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "role",
+    "label": "Role",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "organization",
+    "label": "Organization",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "start",
+    "label": "Start (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "end",
+    "label": "End (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "current",
+    "label": "Still active",
+    "type": "bool",
+    "required": false
+   },
+   {
+    "key": "bullets",
+    "label": "What you did",
+    "type": "list",
+    "required": false
+   }
+  ]
+ },
+ "courses": {
+  "label": "Courses and training",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "name",
+    "label": "Course",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "provider",
+    "label": "Provider",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "date",
+    "label": "Date (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "link",
+    "label": "Course / certificate link",
+    "type": "url",
+    "required": false
+   }
+  ]
+ },
+ "publications": {
+  "label": "Publications",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "title",
+    "label": "Title",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "venue",
+    "label": "Journal / conference",
+    "type": "text",
+    "required": false
+   },
+   {
+    "key": "date",
+    "label": "Date (YYYY-MM)",
+    "type": "month",
+    "required": false
+   },
+   {
+    "key": "link",
+    "label": "Link",
+    "type": "url",
+    "required": false
+   }
+  ]
+ },
+ "custom_sections": {
+  "label": "Add your own section",
+  "repeat": true,
+  "min": 0,
+  "fields": [
+   {
+    "key": "title",
+    "label": "Section title (max 40 characters, letters and numbers only)",
+    "type": "text",
+    "required": true
+   },
+   {
+    "key": "entries",
+    "label": "Entries",
+    "type": "repeat",
+    "required": true,
+    "fields": [
+     {
+      "key": "heading",
+      "label": "Heading",
+      "type": "text",
+      "required": false
+     },
+     {
+      "key": "subheading",
+      "label": "Sub-heading",
+      "type": "text",
+      "required": false
+     },
+     {
+      "key": "date",
+      "label": "Date (YYYY-MM or text like '2025')",
+      "type": "text",
+      "required": false
+     },
+     {
+      "key": "link",
+      "label": "Link",
+      "type": "url",
+      "required": false
+     },
+     {
+      "key": "bullets",
+      "label": "Bullets",
+      "type": "list",
+      "required": false
+     }
+    ]
+   }
+  ]
+ },
+ "options": {
+  "label": "Options",
+  "repeat": false,
+  "fields": [
+   {
+    "key": "template",
+    "label": "Design",
+    "type": "select",
+    "required": false,
+    "options": [
+     "classic",
+     "modern",
+     "europass",
+     "elegant"
+    ]
+   },
+   {
+    "key": "layout",
+    "label": "Section order",
+    "type": "select",
+    "required": false,
+    "options": [
+     "graduate",
+     "experienced"
+    ],
+    "help": "graduate: education and projects first; experienced: experience first"
+   },
+   {
+    "key": "include_photo",
+    "label": "Include my photo (an ATS-safe copy without it is also created)",
+    "type": "bool",
+    "required": false
+   },
+   {
+    "key": "show_link_urls",
+    "label": "Also print the full web address after each link",
+    "type": "bool",
+    "required": false,
+    "help": "Some ATS ignore the address behind a link. Turn this on if you want the address in the text too."
+   },
+   {
+    "key": "section_order",
+    "label": "Custom section order (advanced)",
+    "type": "list",
+    "required": false
+   }
+  ]
+ }
+}

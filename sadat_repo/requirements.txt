@@ -1,0 +1,11 @@
+pandas
+SQLAlchemy>=2.0
+requests
+beautifulsoup4
+lxml
+openpyxl
+reportlab
+python-docx
+pypdf
+Pillow
+# production database only:  psycopg2-binary

@@ -1,0 +1,142 @@
+{
+ "personal": {
+  "full_name": "Omar Hassan",
+  "email": "omar.hassan@example.com",
+  "phone": "+20 100 123 4567",
+  "city": "Cairo",
+  "country": "Egypt",
+  "linkedin": "https://www.linkedin.com/in/omar-hassan-example",
+  "github": "https://github.com/omarhassan-example",
+  "nationality": "Egyptian",
+  "photo_path": ""
+ },
+ "headline": "Junior Data Analyst",
+ "summary": "Computer and information sciences graduate with a focus on machine learning and data analysis. Built an AI interview simulator as a graduation project. Looking for a junior data analyst role.",
+ "education": [
+  {
+   "institution": "Sadat Academy for Management Sciences",
+   "degree": "BSc",
+   "field": "Computers and Information",
+   "location": "Cairo, Egypt",
+   "start": "2022-09",
+   "end": "2026-06",
+   "expected": true,
+   "gpa": "3.3/4.0",
+   "details": [
+    "Relevant courses: Database Systems, Statistics, Machine & Deep Learning, Data Mining"
+   ]
+  }
+ ],
+ "experience": [
+  {
+   "title": "Data Analyst Intern",
+   "company": "Example Analytics Co.",
+   "location": "Cairo, Egypt",
+   "type": "Internship",
+   "start": "2025-07",
+   "end": "2025-09",
+   "current": false,
+   "bullets": [
+    "Cleaned and joined sales tables in SQL, cutting weekly report preparation from 3 hours to 1 hour.",
+    "Built 4 Power BI dashboards used by the sales team in weekly meetings."
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "name": "HireReady: AI Job Interview Simulator",
+   "role": "Team member",
+   "start": "2025-10",
+   "end": "2026-05",
+   "technologies": [
+    "Python",
+    "NLP",
+    "Machine Learning"
+   ],
+   "link": "github.com/omarhassan-example/hireready",
+   "bullets": [
+    "Implemented the answer-scoring module using NLP models in Python.",
+    "Tested the simulator with 20 students and used their feedback to improve the question set."
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "group": "Programming",
+   "items": [
+    "Python",
+    "SQL"
+   ]
+  },
+  {
+   "group": "Data and AI",
+   "items": [
+    "Pandas",
+    "NumPy",
+    "Machine Learning",
+    "NLP",
+    "Power BI",
+    "Excel"
+   ]
+  },
+  {
+   "group": "Tools",
+   "items": [
+    "Git",
+    "Linux"
+   ]
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft Azure Fundamentals (AZ-900)",
+   "issuer": "Microsoft",
+   "date": "2025-12",
+   "credential": "ABC123-EXAMPLE",
+   "link": "https://learn.microsoft.com/credentials/example"
+  }
+ ],
+ "mother_tongue": "Arabic",
+ "languages": [
+  {
+   "language": "English",
+   "overall": "C1",
+   "listening": "C1",
+   "reading": "C1",
+   "speaking": "B2",
+   "writing": "C1",
+   "certificate": "IELTS Academic",
+   "certificate_score": "7.5",
+   "certificate_date": "2025-03",
+   "certificate_link": "https://example.com/ielts-verify"
+  },
+  {
+   "language": "French",
+   "overall": "A2",
+   "listening": "A2",
+   "reading": "A2",
+   "speaking": "A1",
+   "writing": "A2"
+  }
+ ],
+ "custom_sections": [
+  {
+   "title": "Hackathons",
+   "entries": [
+    {
+     "heading": "Cairo AI Hackathon, 2nd place",
+     "subheading": "Team of 4",
+     "date": "2025-04",
+     "bullets": [
+      "Built a CV-screening prototype in 24 hours."
+     ]
+    }
+   ]
+  }
+ ],
+ "options": {
+  "template": "classic",
+  "layout": "graduate",
+  "include_photo": false
+ }
+}
